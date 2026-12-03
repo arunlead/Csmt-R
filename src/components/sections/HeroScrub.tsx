@@ -61,9 +61,9 @@ export default function HeroScrub() {
           scrollTrigger: {
             trigger: section,
             start: "top top",
-            end: "+=250%",
+            end: onPhone ? "+=120%" : "+=250%",
             pin: true,
-            scrub: 0.4,
+            scrub: onPhone ? true : 0.4,
             anticipatePin: 1,
             onUpdate: (self) => {
               const p = self.progress;

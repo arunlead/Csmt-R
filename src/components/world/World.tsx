@@ -75,7 +75,7 @@ export default function World() {
       const total = r.height - vh;
       const raw = total > 0 ? clamp(-r.top / total) : 0;
       const prev = worldState.progress;
-      const p = prev + (raw - prev) * (1 - Math.exp(-7 * dt));
+      const p = desktop ? prev + (raw - prev) * (1 - Math.exp(-7 * dt)) : raw;
       worldState.progress = p;
       worldState.velocity = (p - prev) / dt;
 
@@ -94,8 +94,18 @@ export default function World() {
       });
     };
 
-    gsap.ticker.add(tick);
-    return () => gsap.ticker.remove(tick);
+    if (desktop) {
+      gsap.ticker.add(tick);
+      return () => gsap.ticker.remove(tick);
+    }
+
+    tick();
+    window.addEventListener("scroll", tick, { passive: true });
+    window.addEventListener("resize", tick);
+    return () => {
+      window.removeEventListener("scroll", tick);
+      window.removeEventListener("resize", tick);
+    };
   }, [desktop]);
 
   return (
