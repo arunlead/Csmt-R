@@ -5,7 +5,7 @@ export default function Mascot() {
     <section
       id="mascot"
       aria-labelledby="mascot-title"
-      className="relative isolate overflow-hidden border-t border-[#F2C27A]/15 bg-[#09080b] px-5 py-20 sm:px-8 md:px-12 md:py-28"
+      className="premium-surface relative isolate overflow-hidden border-t border-[#F2C27A]/20 px-5 py-20 sm:px-8 md:px-12 md:py-28"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <div>
@@ -21,7 +21,7 @@ export default function Mascot() {
               mascot.
             </span>
           </h2>
-          <p className="mt-5 max-w-lg text-base leading-relaxed text-white/60 sm:text-lg">
+          <p className="mt-5 max-w-lg text-base leading-relaxed text-white/80 sm:text-lg">
             A symbol of curiosity, privacy and responsible exploration—the values
             that guide our community.
           </p>

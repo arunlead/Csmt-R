@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #05070d;
-  --fg: #e9f0ff;
-  --muted: #8b97b3;
+  --bg: #08090c;
+  --fg: #f3efe8;
+  --muted: #b2aa9e;
   --ice: #7fd8ff;
   --magenta: #ff2e93;
   --amber: #ffb44a;
@@ -28,10 +28,26 @@ html {
 }
 
 body {
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(190, 145, 83, 0.1), transparent 34rem),
+    linear-gradient(180deg, #0d0d10 0%, #08090c 52%, #0c0a08 100%);
   color: var(--fg);
   font-family: var(--font-instrument), system-ui, sans-serif;
   overflow-x: hidden;
+}
+
+.premium-hero {
+  background-color: #08090c;
+  background-image:
+    radial-gradient(ellipse 48% 72% at 76% 38%, rgba(198, 150, 87, 0.2), transparent 72%),
+    radial-gradient(ellipse 100% 100% at 8% 0%, #171518 0%, #0b0b0e 58%, #07080a 100%);
+}
+
+.premium-surface {
+  background-color: #090a0d;
+  background-image:
+    radial-gradient(ellipse at 84% 0%, rgba(190, 145, 83, 0.1), transparent 34rem),
+    linear-gradient(155deg, #111114 0%, #090a0d 62%, #100d0a 100%);
 }
 
 /* Lenis smooth scroll */
@@ -135,6 +151,6 @@ html.lenis, html.lenis body { height: auto; }
 
 .legal-ambient {
   background:
-    radial-gradient(ellipse at 18% 0%, rgba(242, 194, 122, 0.09), transparent 38%),
-    radial-gradient(ellipse at 86% 100%, rgba(229, 154, 107, 0.06), transparent 40%);
+    radial-gradient(ellipse at 18% 0%, rgba(242, 194, 122, 0.12), transparent 38%),
+    radial-gradient(ellipse at 86% 100%, rgba(229, 154, 107, 0.08), transparent 40%);
 }

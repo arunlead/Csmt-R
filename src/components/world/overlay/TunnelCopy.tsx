@@ -34,7 +34,7 @@ export default function TunnelCopy() {
         <br />
         the network.
       </h2>
-      <p className="mt-5 max-w-md text-lg text-white/65">
+      <p className="mt-5 max-w-md text-lg leading-relaxed text-white/85">
         Every system has a way in. We teach you to find it, and to close it.
       </p>
     </div>

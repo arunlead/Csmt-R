@@ -45,7 +45,7 @@ export default function LegalNotice() {
       ref={section}
       id="legal"
       aria-labelledby="legal-title"
-      className="relative isolate overflow-hidden border-t border-[#F2C27A]/15 bg-[#08070a] px-5 py-20 sm:px-8 md:px-12 md:py-28"
+      className="premium-surface relative isolate overflow-hidden border-t border-[#F2C27A]/20 px-5 py-20 sm:px-8 md:px-12 md:py-28"
     >
       <div className="legal-ambient pointer-events-none absolute inset-0 -z-10" />
       <div
@@ -83,7 +83,7 @@ export default function LegalNotice() {
               <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#F2C27A]/70">
                 {notice.label}
               </p>
-              <p className="mt-5 text-sm leading-7 text-white/65 sm:text-base">
+              <p className="mt-5 text-sm leading-7 text-white/80 sm:text-base">
                 {index === 0 ? `${notice.text} ${legal.disclaimer}` : notice.text}
               </p>
             </article>
@@ -100,12 +100,12 @@ export default function LegalNotice() {
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#F2C27A]/70">
               Copyright notice
             </p>
-            <p className="mt-3 max-w-3xl text-sm leading-7 text-white/65 sm:text-base">
+            <p className="mt-3 max-w-3xl text-sm leading-7 text-white/80 sm:text-base">
               Website designs, content and elements are original creations by CSMT
               member Faizaan and are protected by copyright law. The registration
               form is powered by Jotform.
             </p>
-            <p className="mt-4 text-xs leading-6 text-white/40">
+            <p className="mt-4 text-xs leading-6 text-white/65">
               For questions about these notices, contact the CSMT team at{" "}
               <a
                 href={`mailto:${brand.email}`}
@@ -117,17 +117,17 @@ export default function LegalNotice() {
             </p>
           </div>
           <div className="border-t border-white/10 pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
               CSMT / Legal
             </p>
-            <p className="mt-2 max-w-xs text-sm leading-6 text-white/45">
+            <p className="mt-2 max-w-xs text-sm leading-6 text-white/70">
               Use all learning materials responsibly and only with proper
               authorisation.
             </p>
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>{legal.copyright}</p>
           <Link
             href="/"

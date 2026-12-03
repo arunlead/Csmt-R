@@ -19,14 +19,14 @@ function CameraRig() {
 }
 
 export default function WorldCanvas({ active }: { active: boolean }) {
-  const dust = useMemo(() => (window.innerWidth < 1100 ? 500 : 900), []);
+  const dust = useMemo(() => (window.innerWidth < 1440 ? 250 : 450), []);
 
   return (
     <div className="pointer-events-none absolute inset-0 z-0" aria-hidden="true">
       <Canvas
         frameloop={active ? "always" : "never"}
-        dpr={[1, 1.75]}
-        gl={{ antialias: false, powerPreference: "high-performance" }}
+        dpr={[1, 1.5]}
+        gl={{ antialias: false, powerPreference: "default" }}
         camera={{ fov: 50, near: 0.1, far: 200, position: [0, 0, 0] }}
         eventSource={document.body}
         eventPrefix="client"

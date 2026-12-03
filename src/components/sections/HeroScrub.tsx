@@ -199,7 +199,7 @@ export default function HeroScrub() {
     <section
       ref={root}
       id="home"
-      className="relative isolate h-[100svh] w-full overflow-hidden bg-[#09080b] [background-image:radial-gradient(ellipse_70%_75%_at_72%_42%,#2a2013_0%,#14110f_48%,#09080b_100%)]"
+      className="premium-hero relative isolate h-[100svh] w-full overflow-hidden"
     >
       {phone ? (
         /* PHONE: ready-made pictures, already colour-graded, no heavy blending */
@@ -262,7 +262,7 @@ export default function HeroScrub() {
       {/* status, bottom right */}
       <div className="absolute bottom-8 right-8 hidden items-center gap-2 font-mono text-xs sm:flex md:right-14">
         <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#F2C27A]" />
-        <span className="text-white/50">STATUS</span>
+        <span className="text-white/65">STATUS</span>
         <span ref={status} className="text-white">TYPING</span>
       </div>
 
@@ -277,7 +277,7 @@ export default function HeroScrub() {
             {brand.name}
           </h1>
           <p className="mt-4 font-mono text-sm text-[#F2C27A] md:text-base">{brand.full}</p>
-          <p className="mt-6 max-w-md text-lg text-white/70">{brand.tagline}</p>
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-white/85">{brand.tagline}</p>
         </div>
       </div>
 
@@ -292,7 +292,7 @@ export default function HeroScrub() {
 
       {/* scroll hint */}
       <div className="absolute inset-x-0 bottom-8 flex justify-center font-mono text-xs text-white/50">
-        <span className="animate-bounce">SCROLL TO ACCESS</span>
+        <span className="animate-bounce">SCROLL TO EXPLORE</span>
       </div>
     </section>
   );

@@ -62,13 +62,13 @@ export default function HeadquartersCards() {
             ref={(el) => {
               cards.current[i] = el;
             }}
-            className="rounded-2xl border border-white/10 bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/60 md:bg-black/35 p-6 opacity-0 shadow-[0_0_80px_-30px_rgba(242,194,122,0.55)] backdrop-blur-xl md:p-8"
+            className="rounded-2xl border border-white/15 bg-[#090A0D]/95 p-6 opacity-0 shadow-[0_0_80px_-30px_rgba(242,194,122,0.32)] md:p-8"
           >
             <p className="font-mono text-xs text-[#F2C27A]/80">{p.file}</p>
             <h3 className="mt-3 font-[family-name:var(--font-unbounded)] text-2xl font-black leading-tight text-white md:text-3xl">
               {p.title}
             </h3>
-            <p className="mt-3 text-white/70">{p.text}</p>
+            <p className="mt-3 leading-relaxed text-white/85">{p.text}</p>
             <ul className="mt-5 flex flex-wrap gap-2">
               {p.items.map((it) => (
                 <li

@@ -136,7 +136,7 @@ function Plate({
 /* runs once when the picture has loaded */
 function prepare(t: THREE.Texture) {
   t.colorSpace = THREE.SRGBColorSpace;
-  t.anisotropy = 8;
+  t.anisotropy = 4;
   t.needsUpdate = true;
 }
 

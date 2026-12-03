@@ -16,7 +16,7 @@ export default function Members() {
     <section
       id="members"
       aria-labelledby="members-title"
-      className="relative isolate overflow-hidden border-t border-[#F2C27A]/15 bg-[#09080b] px-5 py-24 sm:px-8 md:px-12 md:py-32"
+      className="premium-surface relative isolate overflow-hidden border-t border-[#F2C27A]/20 px-5 py-24 sm:px-8 md:px-12 md:py-32"
     >
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_0%,rgba(242,194,122,0.12),transparent_55%)]" />
       <div className="mx-auto max-w-7xl">
@@ -34,7 +34,7 @@ export default function Members() {
                 members.
               </span>
             </h2>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/60 sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
               A curious, collaborative community building skills across cybersecurity,
               software and media technology.
             </p>
@@ -42,7 +42,7 @@ export default function Members() {
 
           <div className="grid grid-cols-2 gap-3 sm:gap-4">
             <div className="rounded-2xl border border-white/10 bg-white/[0.035] p-4 sm:min-w-36 sm:p-5">
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/45">
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/65">
                 Members
               </p>
               <p className="mt-2 text-3xl font-semibold text-white">{team.total}</p>
@@ -52,13 +52,13 @@ export default function Members() {
                 Open places
               </p>
               <p className="mt-2 text-3xl font-semibold text-[#FFE0A3]">{team.openSlots}</p>
-              <p className="mt-1 text-xs text-white/45">{team.note}</p>
+              <p className="mt-1 text-xs text-white/65">{team.note}</p>
             </div>
           </div>
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-y border-white/10 py-5 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.16em] text-white/55">
+          <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.16em] text-white/70">
             <span className="relative flex h-2.5 w-2.5">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400/50" />
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
@@ -81,7 +81,7 @@ export default function Members() {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Find a member"
-              className="w-full rounded-full border border-white/10 bg-white/[0.04] py-3 pl-11 pr-4 text-sm text-white outline-none transition placeholder:text-white/35 focus:border-[#F2C27A]/50 focus:bg-white/[0.07]"
+              className="w-full rounded-full border border-white/15 bg-white/[0.05] py-3 pl-11 pr-4 text-sm text-white outline-none transition placeholder:text-white/55 focus:border-[#F2C27A]/60 focus:bg-white/[0.08]"
             />
           </label>
         </div>
@@ -102,12 +102,12 @@ export default function Members() {
         </div>
 
         {filteredMembers.length === 0 && (
-          <p className="py-16 text-center text-sm text-white/50" role="status">
+          <p className="py-16 text-center text-sm text-white/70" role="status">
             No members match “{query}”.
           </p>
         )}
 
-        <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-white/45 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-white/65 sm:flex-row sm:items-center sm:justify-between">
           <p>
             Showing {filteredMembers.length} of {members.length} team members
           </p>

@@ -1,9 +1,9 @@
 export const brand = {
   name: "CSMT",
   full: "Cybersecurity and Media Tech",
-  tagline: "Play with systems. Control it, design it.",
+  tagline: "Secure technology, built with purpose.",
   intro:
-    "CSMT creates highly secured and feasible websites, software, IT systems and ethical hacking and cybersecurity practices. We run workshops and courses on ethical hacking, cybersecurity, computer science, and technical and non-technical subjects for multiple institutions.",
+    "CSMT builds secure websites, software, and IT systems. We also run practical workshops and courses in cybersecurity, ethical hacking, computer science, and related subjects.",
   email: "5zaanu@gmail.com",
 };
 
@@ -15,11 +15,11 @@ export const security = [
 ];
 
 export const media = [
-  "Create Website",
+  "Website Development",
   "Billing Software",
   "ERP Systems",
-  "Software Solutions",
-  "Distributed Cloud",
+  "Custom Software",
+  "Cloud Infrastructure",
 ];
 
 export const team = {
@@ -107,19 +107,19 @@ export const pillars = [
     id: "encrypted-media",
     file: "media-pipeline.sys",
     title: "Encrypted Media Pipelines",
-    text: "We build the software your team runs on, from websites to ERP, and protect text and media with our own encryption tool.",
+    text: "We build websites, business software, and ERP systems, and protect sensitive text and media with our encryption tool.",
     items: [...media, "Automated Text and Media Encryption"],
   },
   {
     id: "autonomous-defense",
     file: "defense.sys",
     title: "Autonomous Defense",
-    text: "Workshops, studies and challenges where members learn to spot AI manipulation, trace incidents and report bugs responsibly.",
+    text: "Our workshops and guided challenges help members recognise AI manipulation, investigate cyber incidents, and report vulnerabilities responsibly.",
     items: [
       "AI Manipulation Safety",
       "Cyber Forensic Workshop",
       "Ethical Hacking Workshop",
-      "Bug Bounty study",
+      "Bug Bounty Studies",
     ],
   },
 ];
@@ -133,9 +133,9 @@ export const nav = [
 ] as const;
 
 export const about = {
-  who: "CSMT, short for Cyber Security and Media Technology (formerly BSC Hacking and Media Tec), creates secure websites, software and IT systems, and runs workshops and courses on ethical hacking, cybersecurity and computer science for multiple institutions.",
+  who: "CSMT (Cyber Security and Media Technology, formerly BSC Hacking and Media Tec) builds secure digital products and delivers practical training in cybersecurity, ethical hacking, and computer science.",
   mission:
-    "Our mission is to drive technological innovation, improve digital literacy and advance secure computing practices, with a strong focus on studying AI systems and integrating them safely into professional and personal life.",
+    "We help people use technology confidently through secure systems, practical digital skills, and the responsible use of AI.",
   chips: [
     "Ethical hacking",
     "Cybersecurity",

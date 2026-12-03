@@ -49,8 +49,9 @@ export default function World() {
   const endFade = useRef<HTMLDivElement>(null);
 
   const desktop = useMedia("(min-width: 768px)");
+  const graphics = useMedia("(min-width: 1100px) and (max-width: 2200px) and (hover: hover) and (pointer: fine)");
   const reduce = useMedia("(prefers-reduced-motion: reduce)");
-  const useGL = desktop && !reduce;
+  const useGL = graphics && !reduce;
 
   const mounted = useInView(root, "150% 0px", true); // start loading early
   const visible = useInView(root, "0px", false); // only draw while on screen
@@ -75,7 +76,7 @@ export default function World() {
       const total = r.height - vh;
       const raw = total > 0 ? clamp(-r.top / total) : 0;
       const prev = worldState.progress;
-      const p = desktop ? prev + (raw - prev) * (1 - Math.exp(-7 * dt)) : raw;
+      const p = useGL ? prev + (raw - prev) * (1 - Math.exp(-7 * dt)) : raw;
       worldState.progress = p;
       worldState.velocity = (p - prev) / dt;
 
@@ -94,7 +95,7 @@ export default function World() {
       });
     };
 
-    if (desktop) {
+    if (useGL) {
       gsap.ticker.add(tick);
       return () => gsap.ticker.remove(tick);
     }
@@ -106,14 +107,14 @@ export default function World() {
       window.removeEventListener("scroll", tick);
       window.removeEventListener("resize", tick);
     };
-  }, [desktop]);
+  }, [desktop, useGL]);
 
   return (
     <section
       ref={root}
       id="world"
       aria-label="CSMT network"
-      className="relative bg-[#09080b]"
+      className="premium-surface relative"
       style={{ height: `calc(100svh + ${TOTAL_VH}vh)` }}
     >
       <span

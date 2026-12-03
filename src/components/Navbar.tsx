@@ -46,10 +46,10 @@ export default function Navbar() {
     <header className="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center px-3 pt-3 md:px-6 md:pt-4">
       <nav
         aria-label="Main"
-        className={`pointer-events-auto relative flex h-14 w-full max-w-6xl items-center justify-between rounded-full border pl-5 pr-2 backdrop-blur-xl transition-all duration-500 ${
+        className={`pointer-events-auto relative flex h-14 w-full max-w-6xl items-center justify-between rounded-full border pl-5 pr-2 transition-all duration-500 ${
           scrolled
-            ? "border-white/15 bg-[#100D12]/85 shadow-[0_10px_50px_-10px_rgba(0,0,0,0.9)]"
-            : "border-white/10 bg-[#100D12]/45 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.8)]"
+              ? "border-white/15 bg-[#14120F] shadow-[0_10px_50px_-10px_rgba(0,0,0,0.7)]"
+              : "border-white/10 bg-[#14120F]/90 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.6)]"
         }`}
       >
         {/* top highlight */}
@@ -62,7 +62,7 @@ export default function Navbar() {
             <span className="font-[family-name:var(--font-unbounded)] text-[15px] font-black tracking-wide text-white">
               CSMT
             </span>
-            <span className="mt-1 hidden font-mono text-[8px] uppercase tracking-[0.28em] text-white/45 sm:block">
+            <span className="mt-1 hidden font-mono text-[8px] uppercase tracking-[0.28em] text-white/60 sm:block">
               Cyber · Media · Tech
             </span>
           </span>
@@ -79,7 +79,7 @@ export default function Navbar() {
                   aria-current={active ? "page" : undefined}
                   onClick={() => setMenu({ pathname, open: false })}
                   className={`relative block rounded-full px-4 py-2 text-[13px] font-medium tracking-wide transition-colors duration-300 ${
-                    active ? "bg-white/10 text-white" : "text-white/60 hover:bg-white/5 hover:text-white"
+                    active ? "bg-white/10 text-white" : "text-white/75 hover:bg-white/5 hover:text-white"
                   }`}
                 >
                   {l.label}
@@ -117,7 +117,7 @@ export default function Navbar() {
 
         {/* mobile panel */}
         <div
-          className={`absolute inset-x-0 top-full mt-2 origin-top rounded-3xl border border-white/10 bg-[#100D12]/95 p-3 backdrop-blur-xl transition-all duration-300 lg:hidden ${
+          className={`absolute inset-x-0 top-full mt-2 origin-top rounded-3xl border border-white/10 bg-[#14120F] p-3 transition-all duration-300 lg:hidden ${
             open ? "pointer-events-auto scale-100 opacity-100" : "pointer-events-none scale-95 opacity-0"
           }`}
         >
@@ -129,7 +129,7 @@ export default function Navbar() {
               style={{ transitionDelay: open ? `${i * 40}ms` : "0ms" }}
               className={`flex items-center justify-between rounded-2xl px-4 py-3 text-[15px] transition-all duration-300 ${
                 open ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0"
-              } ${pathname === l.href ? "bg-white/10 text-white" : "text-white/70 hover:bg-white/5"}`}
+              } ${pathname === l.href ? "bg-white/10 text-white" : "text-white/85 hover:bg-white/5"}`}
             >
               {l.label}
               <span className="font-mono text-[10px] text-white/30">{String(i + 1).padStart(2, "0")}</span>
